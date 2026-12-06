@@ -7,6 +7,8 @@
 # The IPA is unsigned: sign it while installing (AltStore, SideStore,
 # Sideloadly) or with your own certificate.
 name: iOS build
+# tool/release.dart in the app finds its run by this title
+run-name: iOS ${{ github.event.inputs.ref }}
 
 on:
   workflow_dispatch:
