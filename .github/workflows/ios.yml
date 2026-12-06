@@ -2,7 +2,7 @@
 #
 # Lives in this public repo so it runs on GitHub's free macOS runners.
 # Secret SOURCE_TOKEN: a fine-grained token with read-only "Contents"
-# access to neihc1002/truyen_epub and neihc1002/thuquan-tqx-kit.
+# access to neihc1002/thuquan-app and neihc1002/thuquan-tqx-kit.
 #
 # The IPA is unsigned: sign it while installing (AltStore, SideStore,
 # Sideloadly) or with your own certificate.
@@ -28,7 +28,7 @@ jobs:
       - name: Check out the app
         uses: actions/checkout@v4
         with:
-          repository: neihc1002/truyen_epub
+          repository: neihc1002/thuquan-app
           ref: ${{ github.event.inputs.ref }}
           token: ${{ secrets.SOURCE_TOKEN }}
           path: app
