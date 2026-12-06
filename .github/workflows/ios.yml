@@ -1,0 +1,85 @@
+# Builds the iOS app (unsigned IPA) from the private app repo.
+#
+# Lives in this public repo so it runs on GitHub's free macOS runners.
+# Secret SOURCE_TOKEN: a fine-grained token with read-only "Contents"
+# access to neihc1002/truyen_epub and neihc1002/thuquan-tqx-kit.
+#
+# The IPA is unsigned: sign it while installing (AltStore, SideStore,
+# Sideloadly) or with your own certificate.
+name: iOS build
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: App branch, tag or commit
+        default: ios
+        required: true
+
+concurrency:
+  group: ios-${{ github.event.inputs.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ipa:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - name: Check out the app
+        uses: actions/checkout@v4
+        with:
+          repository: neihc1002/truyen_epub
+          ref: ${{ github.event.inputs.ref }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: app
+
+      - name: Let pub fetch private git packages
+        env:
+          TOKEN: ${{ secrets.SOURCE_TOKEN }}
+        run: git config --global url."https://x-access-token:${TOKEN}@github.com/".insteadOf "https://github.com/"
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.38.5
+          channel: stable
+          cache: true
+
+      - name: Drop the Android default flavor
+        # iOS has no flavors; "default-flavor: full" would ask Xcode for a
+        # "full" scheme. Only Android-only assets hang on that flavor.
+        working-directory: app
+        run: sed -i '' '/^  default-flavor:/d' pubspec.yaml
+
+      - name: Build
+        working-directory: app
+        run: |
+          flutter pub get
+          flutter build ios --release --no-codesign
+
+      - name: Check the QuickJS symbols survived linking
+        # the runtime is looked up by name at run time (dlsym), so a stripped
+        # symbol only shows up as a crash on the phone
+        working-directory: app/build/ios/iphoneos/Runner.app
+        run: |
+          bin=$(find . -path '*tqx_runtime.framework/tqx_runtime' | head -1)
+          [ -n "$bin" ] || bin=Runner
+          echo "looking in $bin"
+          nm -gU "$bin" | grep -E ' _tqx_(new|eval|free)$' || { echo "tqx_* symbols missing"; exit 1; }
+
+      - name: Package the IPA
+        id: ipa
+        working-directory: app
+        run: |
+          ver=$(grep '^version:' pubspec.yaml | sed 's/version: *//; s/+.*//')
+          name="thuquan-${ver}-${GITHUB_RUN_NUMBER}.ipa"
+          mkdir -p out/Payload
+          cp -R build/ios/iphoneos/Runner.app out/Payload/
+          (cd out && zip -qry "../$name" Payload)
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+          ls -l "$name"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.ipa.outputs.name }}
+          path: app/${{ steps.ipa.outputs.name }}
+          retention-days: 14
