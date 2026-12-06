@@ -1,9 +1,13 @@
 # Thu Quan: releases
 
-This repo only hosts releases of the Thu Quan app (full / sideload edition, Android).
+This repo hosts releases of the Thu Quan app: Android (phone and TV), Windows and iOS.
 
-- **Download:** see [Releases](../../releases). Pick the APK for your device:
-  `arm64-v8a` (most phones), `armeabi-v7a` (older 32-bit phones), `x86_64` (emulators).
+- **Download:** see [Releases](../../releases).
+  - Android phone: `thuquan-<v>-<abi>.apk`: `arm64-v8a` (most phones), `armeabi-v7a`
+    (older 32-bit phones), `x86_64` (emulators).
+  - Android TV: `thuquan-tv-<v>-<abi>.apk` (most TV boxes are `armeabi-v7a` or `arm64-v8a`).
+  - Windows: `thuquan-<v>-windows-x64.zip`, unzip into a folder of your own.
+  - iOS: `thuquan-<v>-ios.ipa`, unsigned: install with AltStore, SideStore or Sideloadly.
 - **Auto-update:** the app reads `latest.json` from this repo, tells you when a new
   version is out, downloads the APK, checks its sha256 and opens the installer.
   Installs over the existing app, your data is kept.
@@ -21,7 +25,10 @@ The Google Play edition updates through Google Play and does not use this repo.
     "arm64-v8a":   { "url": "https://github.com/…/releases/download/v1.0.0/thuquan-1.0.0-arm64-v8a.apk", "sha256": "…", "size": 0 },
     "armeabi-v7a": { "url": "…", "sha256": "…", "size": 0 },
     "x86_64":      { "url": "…", "sha256": "…", "size": 0 }
-  }
+  },
+  "tv":      { "arm64-v8a": { … }, "armeabi-v7a": { … }, "x86_64": { … } },
+  "windows": { "x64": { … } },
+  "ios":     { "arm64": { … } }
 }
 ```
 
