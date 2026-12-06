@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "date": "2026-12-06",
-  "notes": "Thu Quan 1.0.0 & C:\\src\\flutter/bin/internal/exit_with_errorlevel.bat",
+  "notes": "Thu Quan 1.0.0\n\n- Genre list page for TQX sources; genre chips on the detail page open the matching list\n- In-app updates from the thuquan-releases repo\n- The Thu Quan extension repository is built in (full edition)\n- All extensions reset to 1.0.0",
   "apk": {
     "arm64-v8a": {
       "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.0.0/thuquan-1.0.0-arm64-v8a.apk",
