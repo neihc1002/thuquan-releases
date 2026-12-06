@@ -1,22 +1,22 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "date": "2026-12-06",
-  "notes": "Thu Quan 1.0.0\n\n- Genre list page for TQX sources; genre chips on the detail page open the matching list\n- In-app updates from the thuquan-releases repo\n- The Thu Quan extension repository is built in (full edition)\n- All extensions reset to 1.0.0",
+  "notes": "## Thu Quan 1.0.1\n\n- EPUB downloads now pause and resume when a source rate-limits (e.g. TYT) instead of marking chapters as failed; a countdown shows while waiting.",
   "apk": {
     "arm64-v8a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.0.0/thuquan-1.0.0-arm64-v8a.apk",
-      "sha256": "42e19af8b706e90c3d8f78b33ed16d9a17361450e01d3bc86a84695b413af897",
-      "size": 39410036
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.0.1/thuquan-1.0.1-arm64-v8a.apk",
+      "sha256": "577a9160df2fc50470ad627e4287e922224cff1c9589d98ea11b9820deffd071",
+      "size": 39410040
     },
     "armeabi-v7a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.0.0/thuquan-1.0.0-armeabi-v7a.apk",
-      "sha256": "e7ea0576fb2397bf5d7cfb48d871e726253ad3bf5034975aa2475f6f501e9933",
-      "size": 37524856
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.0.1/thuquan-1.0.1-armeabi-v7a.apk",
+      "sha256": "2a1ce63d3b6c771ff92abadfba049519a05830d041172faa4a8cded74e51e8ce",
+      "size": 37541240
     },
     "x86_64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.0.0/thuquan-1.0.0-x86_64.apk",
-      "sha256": "e5feaaf9bd0de069047d6fead68173da66b2ba44e4fb446c1b39c2ccf10782ad",
-      "size": 41133114
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.0.1/thuquan-1.0.1-x86_64.apk",
+      "sha256": "f64ba4c8e726884a353b806948123e879cd182c98acf484951f61f897a29d4ac",
+      "size": 41133118
     }
   }
 }
