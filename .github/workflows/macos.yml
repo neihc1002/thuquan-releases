@@ -1,0 +1,90 @@
+# Builds the macOS app (ad-hoc signed, not notarized) from the private app
+# repo, as a zip holding "Thư Quán.app".
+#
+# Lives in this public repo so it runs on GitHub's free macOS runners.
+# Secret SOURCE_TOKEN: as for ios.yml.
+#
+# Not notarized: after unzipping, macOS says the app "is damaged" or "cannot
+# be opened". Run once: xattr -cr "/Applications/Thư Quán.app"
+# (or right-click > Open, then System Settings > Privacy & Security > Open Anyway).
+name: macOS build
+run-name: macOS ${{ github.event.inputs.ref }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: App branch, tag or commit
+        default: main
+        required: true
+
+concurrency:
+  group: macos-${{ github.event.inputs.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - name: Check out the app
+        uses: actions/checkout@v4
+        with:
+          repository: neihc1002/thuquan-app
+          ref: ${{ github.event.inputs.ref }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: app
+
+      - name: Let pub fetch private git packages
+        env:
+          TOKEN: ${{ secrets.SOURCE_TOKEN }}
+        run: git config --global url."https://x-access-token:${TOKEN}@github.com/".insteadOf "https://github.com/"
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.38.5
+          channel: stable
+          cache: true
+
+      - name: Drop the Android default flavor
+        # macOS has no flavors, as on iOS
+        working-directory: app
+        run: sed -i '' '/^  default-flavor:/d' pubspec.yaml
+
+      - name: Build
+        working-directory: app
+        run: |
+          flutter config --enable-macos-desktop
+          flutter pub get
+          flutter build macos --release
+
+      - name: Check the QuickJS symbols survived linking
+        working-directory: app/build/macos/Build/Products/Release
+        run: |
+          app=$(ls -d *.app | head -1)
+          bin=$(find "$app" -path '*tqx_runtime.framework/*tqx_runtime' -type f | head -1)
+          [ -n "$bin" ] || bin="$app/Contents/MacOS/$(basename "$app" .app)"
+          echo "looking in $bin"
+          nm -gU "$bin" | grep -E ' _tqx_(new|eval|free)$' || { echo "tqx_* symbols missing"; exit 1; }
+
+      - name: Package
+        id: pkg
+        working-directory: app
+        run: |
+          ver=$(grep '^version:' pubspec.yaml | sed 's/version: *//; s/+.*//')
+          name="thuquan-${ver}-${GITHUB_RUN_NUMBER}-macos.zip"
+          src=$(ls -d build/macos/Build/Products/Release/*.app | head -1)
+          mkdir -p out
+          cp -R "$src" "out/Thư Quán.app"
+          # ad-hoc signature over the renamed bundle (Apple silicon refuses
+          # to run unsigned code)
+          codesign --force --deep --sign - "out/Thư Quán.app"
+          (cd out && ditto -c -k --keepParent "Thư Quán.app" "../$name")
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+          ls -l "$name"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.pkg.outputs.name }}
+          path: app/${{ steps.pkg.outputs.name }}
+          retention-days: 14
