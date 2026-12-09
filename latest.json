@@ -1,53 +1,53 @@
 {
-  "version": "1.1.1",
-  "date": "2026-12-08",
-  "notes": "## Thu Quan 1.1.1\n\nNew\n- Samsung TVs (Tizen, 2017 on): watch on the TV with the Android TV edition as the box. Turn on \"TV Samsung\" in the box's side rail; the box can start with the device and keep running in the background.\n- History page for everything read or watched online.\n- Shelf checks online titles for new chapters and episodes.\n- Recent searches.\n- Settings: block screenshots and screen recording.\n\nWindows\n- Smoother playback: the app no longer stutters or reacts late (pause, dragging the window) while a video plays.\n- Picture in picture: buttons show on hover, and a click no longer pauses.\n\nFixes\n- DevConsole shows video proxy errors.",
+  "version": "1.2.0",
+  "date": "2026-12-09",
+  "notes": "## Thu Quan 1.2.0\n\nNew\n- Cross-device end-to-end encrypted sync (Brave-style 12-word sync chain + QR / 6-digit pairing) across Android, iOS, Windows and Android TV: syncs reading progress, history, stats, reader settings, extensions and optional Private Zone data.\n- Private Zone: hide sources and repos behind a PIN, with encrypted PIN sync across devices and 12-word Forgot PIN recovery.\n- Video player subtitles across all platforms (Android, iOS, Windows, Android TV): on/off, live multi-track switching, SRT / WebVTT / ASS / SSA support, saved font size and timing offset (±2s), plus loading external subtitle files from the device on phone, tablet and desktop.\n\nImprovements\n- Reader settings and read-aloud polish; manage extensions directly from Settings.\n- TQX MediaProxy improvements for cross-origin HLS streams.",
   "apk": {
     "arm64-v8a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.1.1/thuquan-1.1.1-arm64-v8a.apk",
-      "sha256": "9347420253dd4115e66f0bd4ff0c0699fa4636443859dc164ee3a75fef9e6b7b",
-      "size": 39725503
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.2.0/thuquan-1.2.0-arm64-v8a.apk",
+      "sha256": "1d1b48150d8a4c5a8d03371688286eb5f9605f6c135b10c4163fa9be98080936",
+      "size": 40747775
     },
     "armeabi-v7a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.1.1/thuquan-1.1.1-armeabi-v7a.apk",
-      "sha256": "87557758376ac39f5f57e7c906b0f0166acac8302228067ed3ab9043568f428d",
-      "size": 37840315
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.2.0/thuquan-1.2.0-armeabi-v7a.apk",
+      "sha256": "f5d213915834ebb2860534a16d7639913a7aae657ce20835326447e5be4fa4db",
+      "size": 39026431
     },
     "x86_64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.1.1/thuquan-1.1.1-x86_64.apk",
-      "sha256": "e67a8636c55f65477aecdd31966fe0767d78438cc10a32269560124b6757233e",
-      "size": 41448581
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.2.0/thuquan-1.2.0-x86_64.apk",
+      "sha256": "207e6e208b639f28d466ddf6fc86ab18b7ffbc5aca8123e3795e3161720eb1d8",
+      "size": 42470853
     }
   },
   "tv": {
     "arm64-v8a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.1.1/thuquan-tv-1.1.1-arm64-v8a.apk",
-      "sha256": "ee192cc4190f9a988ffd40740e6dcb47d89865b457a9be9c059d326ee9ee3fdb",
-      "size": 32421671
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.2.0/thuquan-tv-1.2.0-arm64-v8a.apk",
+      "sha256": "94050e4b6ac276f2803bdfdc8719d396496f78ecc56a9d707b1f38c6bf45b2e4",
+      "size": 33568146
     },
     "armeabi-v7a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.1.1/thuquan-tv-1.1.1-armeabi-v7a.apk",
-      "sha256": "5b0caee3a1b342bb6c77e105d31ab0bbd50f0e25aa7d96066d033945e420e0ea",
-      "size": 30671289
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.2.0/thuquan-tv-1.2.0-armeabi-v7a.apk",
+      "sha256": "ffd51debac091ed9757bdb2cc58163d78f6725440d47648cebb7f9755fe98db8",
+      "size": 31948832
     },
     "x86_64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.1.1/thuquan-tv-1.1.1-x86_64.apk",
-      "sha256": "be89623c783f92fe3f261bdaa656ac340485c16952ac14dd440809a003eac5b6",
-      "size": 33994200
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.2.0/thuquan-tv-1.2.0-x86_64.apk",
+      "sha256": "9633e5b3bd4a0bc9e6f897dd8214480d272578bf4f4296b52949fa697cd3a49b",
+      "size": 35206211
     }
   },
   "windows": {
     "x64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.1.1/thuquan-1.1.1-windows-x64.zip",
-      "sha256": "5827f6245f2b8c9fe6026ce24c83b90f5a89fc62207a6c64d6c79336e3e08381",
-      "size": 43807995
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.2.0/thuquan-1.2.0-windows-x64.zip",
+      "sha256": "c941a2789bb7ba9a33a3849d08efe50ed105681b34c19961451577daaeb90c7e",
+      "size": 44272855
     }
   },
   "ios": {
     "arm64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.1.1/thuquan-1.1.1-ios.ipa",
-      "sha256": "607ed5e966d172b7ad6af85c6ef47321c7d01077946f635d5b78bce61dff8bb8",
-      "size": 18146428
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.2.0/thuquan-1.2.0-ios.ipa",
+      "sha256": "4bc79a229a4cc3d30119ec19df60089c85c4fc9205c1ad78c537a215e07e9f14",
+      "size": 18594108
     }
   }
 }
