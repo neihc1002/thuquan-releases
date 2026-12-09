@@ -46,8 +46,8 @@
   "ios": {
     "arm64": {
       "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.2.0/thuquan-1.2.0-ios.ipa",
-      "sha256": "4bc79a229a4cc3d30119ec19df60089c85c4fc9205c1ad78c537a215e07e9f14",
-      "size": 18594108
+      "sha256": "d2c5e631fc399094f10201821a725472c72e0a2f2a01330611811dfaba5e27c8",
+      "size": 18596194
     }
   }
 }
