@@ -1,53 +1,53 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "date": "2026-12-11",
-  "notes": "## Thu Quan 1.3.1\n\nFixes\n- iOS: the phone could heat up and lag after leaving a video. Hidden web pages used to find a video link now stop as soon as they are done or the player closes.\n- Leaving the player while it was jumping to the saved position could leave a video loading in the background.\n- Switching episodes on sources that find their video link through a web page could fail to open the next episode.",
+  "notes": "## Thu Quan 1.3.2\n\nNew\n- Video quality menu in the player: pick 1080p / 720p / 480p / 360p when the source offers several, or \"Auto\" for multi-level HLS streams. Switching keeps your position, and the choice is remembered for the next episodes.\n\nFixes\n- \"Continue watching\" on the home screen now fetches a fresh video link instead of reusing an expired one, so it no longer fails to open.",
   "apk": {
     "arm64-v8a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.1/thuquan-1.3.1-arm64-v8a.apk",
-      "sha256": "e7dbb89c9a9a3455d9971ccf92e56765526dd73cdb77a6044c33735dc1284922",
-      "size": 47766085
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.2/thuquan-1.3.2-arm64-v8a.apk",
+      "sha256": "f250b98f33d12b3793f663a01491e905fa2342d4a963f4dba482c4cbd0e92dd7",
+      "size": 47766185
     },
     "armeabi-v7a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.1/thuquan-1.3.1-armeabi-v7a.apk",
-      "sha256": "77cef3b4f86c5a22341416f95d40770cd49c5f621bb42d7080d8fdebbded14d7",
-      "size": 44439119
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.2/thuquan-1.3.2-armeabi-v7a.apk",
+      "sha256": "b0cb27221f1548aaee5f16ac20b5cdaafb0aec751a481be30697c83b36ab237d",
+      "size": 44455603
     },
     "x86_64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.1/thuquan-1.3.1-x86_64.apk",
-      "sha256": "404f2f28a74adee9b4c551eb6b7716887bc45aaf44b05303a2f718166ec57d3b",
-      "size": 50554114
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.2/thuquan-1.3.2-x86_64.apk",
+      "sha256": "388309f35bb828ca3b19623a30efd835ee9ee3d3b10491f1716ee1a5e5ad9994",
+      "size": 50554214
     }
   },
   "tv": {
     "arm64-v8a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.1/thuquan-tv-1.3.1-arm64-v8a.apk",
-      "sha256": "3bc842530e99cc9e7082dae9fd4698e2292b562ad22e2d49e69a7ad303167a8e",
-      "size": 40474468
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.2/thuquan-tv-1.3.2-arm64-v8a.apk",
+      "sha256": "abfd332b4bf3522ba2448128d20255171ebf19b865e7df08f2176a5b109ce36a",
+      "size": 40540080
     },
     "armeabi-v7a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.1/thuquan-tv-1.3.1-armeabi-v7a.apk",
-      "sha256": "4f55f77cceaef3770e6956f79c1ad40fff9e64b6911450e2c6637ed38eded500",
-      "size": 37151224
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.2/thuquan-tv-1.3.2-armeabi-v7a.apk",
+      "sha256": "ef74110b3583daad63624a8cbe994c51a843620fc296d9a5b42b376ea9c76f93",
+      "size": 37184068
     },
     "x86_64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.1/thuquan-tv-1.3.1-x86_64.apk",
-      "sha256": "6e2431fc67754344072207a9e1697476d7316ffb41637b3584e1aced29cda2b2",
-      "size": 43111952
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.2/thuquan-tv-1.3.2-x86_64.apk",
+      "sha256": "7344b78976fce9b6bd55f716bcb57c3fdee1ad2111880650dc1305da84686992",
+      "size": 43177564
     }
   },
   "windows": {
     "x64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.1/thuquan-1.3.1-windows-x64.zip",
-      "sha256": "191eb6a26acbacea050f913d9b535d8caa545b93824d622f38a37e060786a8ac",
-      "size": 44341276
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.2/thuquan-1.3.2-windows-x64.zip",
+      "sha256": "4a148d9625331449d94caff3e05ba3358c3263b9cff3fde0519f98d5c61783f2",
+      "size": 44349852
     }
   },
   "ios": {
     "arm64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.1/thuquan-1.3.1-ios.ipa",
-      "sha256": "f331837efaf134c906a6b350c5d7a4faeece24e2edfe5bd7ef5dd7ae5eafaec1",
-      "size": 18798076
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.2/thuquan-1.3.2-ios.ipa",
+      "sha256": "222e22f211fdf9622090d4bacdaf649cbf0006717b5fc0d8953f9787770a118e",
+      "size": 18808783
     }
   }
 }
