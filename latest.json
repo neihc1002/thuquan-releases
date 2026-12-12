@@ -1,53 +1,53 @@
 {
-  "version": "1.3.3",
+  "version": "1.3.4",
   "date": "2026-12-12",
-  "notes": "## Thu Quan 1.3.3\n\nNew\n- Home tab, now the first screen: a watercolour picture and a quote that change every day, the title you were last reading, then rows for \"in progress\", \"recently updated\", \"recently added\" and your collections, each with a \"see all\" page. Search and history buttons sit on the picture.\n- Collections in the library: group books and online titles into your own lists, add from any item's menu.\n- The navigation bar has four tabs: Home, Library, Explore, Settings. History opens from the home screen.\n- Opening a title from a slow source shows a card with its cover, name and source instead of a plain spinner.\n- Nicer waits in the readers: the chapter name while a chapter loads, a note when the source is slow, a \"next chapter\" card at the end of a comic chapter, and comic pages that shimmer until they arrive and then fade in.\n\nFixes\n- Opening a title from the home screen, library or history no longer pauses while every extension is reloaded.\n\nmacOS\n- thuquan-1.3.3-macos.zip: ad-hoc signed, not notarized. After unzipping, run once: xattr -cr \"/Applications/Thư Quán.app\" (or right-click > Open).",
+  "notes": "## Thu Quan 1.3.4\n\nChanges\n- The collection editor fits a phone screen: the save button stays pinned above the keyboard, the preview sits beside the name, colours keep to one line and name ideas and icons scroll sideways.\n- The home picture now runs up under the status bar.\n\nFixes\n- The collection editor could not be closed on a phone without creating a collection; it now has a close button that never scrolls away.\n\nmacOS\n- thuquan-1.3.4-macos.zip: ad-hoc signed, not notarized. After unzipping, run once: xattr -cr \"/Applications/Thư Quán.app\" (or right-click > Open).",
   "apk": {
     "arm64-v8a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.3/thuquan-1.3.3-arm64-v8a.apk",
-      "sha256": "2038bdaec34481a27e6999e99ddf90b748b6a1e6a915981918a4a2595e886018",
-      "size": 48451032
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-1.3.4-arm64-v8a.apk",
+      "sha256": "0b5b0a094e31dc29de2eb702c67a3d6612b4d41a6b6ef7b989499a0599f9b590",
+      "size": 48451036
     },
     "armeabi-v7a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.3/thuquan-1.3.3-armeabi-v7a.apk",
-      "sha256": "75b673af196a640a24804b52a5425e427d8e30faa8fb15df62a6c50238fb1e29",
-      "size": 45091302
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-1.3.4-armeabi-v7a.apk",
+      "sha256": "fc3550739f957b8458c7f410b41b45cd33497dddf6a5670a8c454f693d0904bf",
+      "size": 45091298
     },
     "x86_64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.3/thuquan-1.3.3-x86_64.apk",
-      "sha256": "4d6bb944d58bf93d6abfd98555e8c5213f4d5359b718bd9be1e6d967e9d438ce",
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-1.3.4-x86_64.apk",
+      "sha256": "6f242948b499ab713fc7c09f16f43527dede7f3d32d2ca28fb32b211cdc55a82",
       "size": 51173529
     }
   },
   "tv": {
     "arm64-v8a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.3/thuquan-tv-1.3.3-arm64-v8a.apk",
-      "sha256": "c01b89cbe734b0a721d3a2141cfddfbe66c6d4f02ece12affc775f50986caeb0",
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-tv-1.3.4-arm64-v8a.apk",
+      "sha256": "5bc28a592c0774a9f51293fb3b256f4e02c5c9a20c2740904607196f03926386",
       "size": 40897251
     },
     "armeabi-v7a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.3/thuquan-tv-1.3.3-armeabi-v7a.apk",
-      "sha256": "1567fd63174f8945b2881a6ea06cb886d4feed9c83f7706e84d502d7799317ef",
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-tv-1.3.4-armeabi-v7a.apk",
+      "sha256": "4225f4890bdbc66b9abb039990189d8f6cb4206a05a3c9e8164c0b774c17cfe2",
       "size": 37606775
     },
     "x86_64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.3/thuquan-tv-1.3.3-x86_64.apk",
-      "sha256": "4b8879d16935d67d6acf769c33167fadca4793d539cf5883364397b75538b656",
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-tv-1.3.4-x86_64.apk",
+      "sha256": "95422b86e11a08ace120040ccc450244d018d7f4da1284e07b9486474881dae7",
       "size": 43534731
     }
   },
   "windows": {
     "x64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.3/thuquan-1.3.3-windows-x64.zip",
-      "sha256": "e5cf6c58617a00e039d04fe37df182f1eec9eda982de5f77db4447609cc93d22",
-      "size": 44813508
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-1.3.4-windows-x64.zip",
+      "sha256": "5b0bc7d1ed96265e548cb9f9991a4691263aa01c4a8fb96900c1db6156ce1ac9",
+      "size": 44814098
     }
   },
   "ios": {
     "arm64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.3/thuquan-1.3.3-ios.ipa",
-      "sha256": "910792e2df37a043dafef34c1263f792e2c749b2a8ecf6a46ad7a37badbc15a1",
-      "size": 19274848
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-1.3.4-ios.ipa",
+      "sha256": "7356cb4c0b01260987424baf2e03b1e46489a9d76e1b793e023628cba96438ca",
+      "size": 19282175
     }
   }
 }
