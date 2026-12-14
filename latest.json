@@ -1,53 +1,46 @@
 {
-  "version": "1.3.4",
-  "date": "2026-12-12",
-  "notes": "## Thu Quan 1.3.4\n\nChanges\n- The collection editor fits a phone screen: the save button stays pinned above the keyboard, the preview sits beside the name, colours keep to one line and name ideas and icons scroll sideways.\n- The home picture now runs up under the status bar.\n\nFixes\n- The collection editor could not be closed on a phone without creating a collection; it now has a close button that never scrolls away.\n\nmacOS\n- thuquan-1.3.4-macos.zip: ad-hoc signed, not notarized. After unzipping, run once: xattr -cr \"/Applications/Thư Quán.app\" (or right-click > Open).",
+  "version": "1.3.5",
+  "date": "2026-12-14",
+  "notes": "## Thư Quán 1.3.5\n\nLưu ý cập nhật Android (chuyển khoá ký cố định)\n- Từ bản 1.3.5, bản Android và Android TV chuyển sang ký bằng khoá cố định riêng thay cho khoá debug cũ.\n- Nếu đang dùng bản 1.3.4 trở xuống, hãy bật Đồng bộ hoặc Tạo bản sao lưu trước, gỡ bản cũ rồi cài bản 1.3.5 một lần duy nhất. Các bản cập nhật sau sẽ cài đè bình thường.\n\nCài đặt & Đồng bộ\n- Thiết kế lại tab Cài đặt: đưa Đồng bộ và sao lưu lên đầu, hiển thị trạng thái và thời điểm đồng bộ thành công gần nhất ngay tại tab.\n- Làm rõ phạm vi đồng bộ và sao lưu (nhắc chép riêng tệp sách EPUB/video), cảnh báo tính riêng tư của tệp sao lưu JSON, xác nhận trước khi ghi đè hoặc khôi phục.\n- Tách Bộ nhớ và tệp thành 4 nhóm theo hậu quả (Tệp có thể tải lại, Chương ngoại tuyến, Cookie đăng nhập, Tệp cá nhân) và tách ảnh trong RAM khỏi dung lượng ổ đĩa.\n- Nhập EPUB từ Cài đặt không chuyển tab khi huỷ; huỷ bảng DNS bảo mật giữ nguyên lựa chọn trước.\n- Tăng độ chặt kiểm tra dữ liệu đồng bộ giữa các thiết bị.\n\nThư viện & Trải nghiệm đọc\n- Thông báo tập / chương mới chỉ bật cho các mục đã thêm vào kệ và có công tắc lựa chọn ngay lúc thêm (mặc định tắt, đổi lại được khi bấm Đã trên kệ hoặc nhấn giữ mục).\n- Đổi nhãn \"Tạo EPUB\" thành \"Xuất ebook\" trên toàn bộ giao diện.\n- Thêm nền đọc ngày/đêm với tuỳ chọn vân giấy, sắp xếp lại trang Khám phá, lưu ảnh bìa và biểu tượng nguồn giữa các lần mở, thống nhất menu trình đọc sách và truyện tranh.",
   "apk": {
     "arm64-v8a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-1.3.4-arm64-v8a.apk",
-      "sha256": "0b5b0a094e31dc29de2eb702c67a3d6612b4d41a6b6ef7b989499a0599f9b590",
-      "size": 48451036
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.5/thuquan-1.3.5-arm64-v8a.apk",
+      "sha256": "7e96853f207de28328a3d853f6301a87f8b4794bd3cfcf87207559c66648a2b6",
+      "size": 48647896
     },
     "armeabi-v7a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-1.3.4-armeabi-v7a.apk",
-      "sha256": "fc3550739f957b8458c7f410b41b45cd33497dddf6a5670a8c454f693d0904bf",
-      "size": 45091298
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.5/thuquan-1.3.5-armeabi-v7a.apk",
+      "sha256": "80dd8206bf77446688c50bcedc0c5e9f24a4212caa4bd751b2b60daa88364c4f",
+      "size": 45288162
     },
     "x86_64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-1.3.4-x86_64.apk",
-      "sha256": "6f242948b499ab713fc7c09f16f43527dede7f3d32d2ca28fb32b211cdc55a82",
-      "size": 51173529
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.5/thuquan-1.3.5-x86_64.apk",
+      "sha256": "e60c999b89f55c8310f451cc42a7197b4851b2ada45b622b701b55e94bc43b16",
+      "size": 51370389
     }
   },
   "tv": {
     "arm64-v8a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-tv-1.3.4-arm64-v8a.apk",
-      "sha256": "5bc28a592c0774a9f51293fb3b256f4e02c5c9a20c2740904607196f03926386",
-      "size": 40897251
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.5/thuquan-tv-1.3.5-arm64-v8a.apk",
+      "sha256": "f2ed9ff53b9a66a77acdc92c217e89e17bdbc0bdc2ade49c6e54215186e5cddf",
+      "size": 40963043
     },
     "armeabi-v7a": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-tv-1.3.4-armeabi-v7a.apk",
-      "sha256": "4225f4890bdbc66b9abb039990189d8f6cb4206a05a3c9e8164c0b774c17cfe2",
-      "size": 37606775
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.5/thuquan-tv-1.3.5-armeabi-v7a.apk",
+      "sha256": "79b8addbe8d95983f0dbd93c1c05551aa7b6d02354bfa95c07fceb78eed2f5b8",
+      "size": 37688951
     },
     "x86_64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-tv-1.3.4-x86_64.apk",
-      "sha256": "95422b86e11a08ace120040ccc450244d018d7f4da1284e07b9486474881dae7",
-      "size": 43534731
-    }
-  },
-  "windows": {
-    "x64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-1.3.4-windows-x64.zip",
-      "sha256": "5b0bc7d1ed96265e548cb9f9991a4691263aa01c4a8fb96900c1db6156ce1ac9",
-      "size": 44814098
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.5/thuquan-tv-1.3.5-x86_64.apk",
+      "sha256": "4c6147e172fc222eacf042c302025d796802a3cfdb78f94deffaf9cf76ce9b07",
+      "size": 43600527
     }
   },
   "ios": {
     "arm64": {
-      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.4/thuquan-1.3.4-ios.ipa",
-      "sha256": "7356cb4c0b01260987424baf2e03b1e46489a9d76e1b793e023628cba96438ca",
-      "size": 19282175
+      "url": "https://github.com/neihc1002/thuquan-releases/releases/download/v1.3.5/thuquan-1.3.5-ios.ipa",
+      "sha256": "fb218b8f67a0d464e69f65458db924e119bf5bb631ed8a41d6893a165e85d981",
+      "size": 19363376
     }
   }
 }
